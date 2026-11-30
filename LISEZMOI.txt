@@ -1,6 +1,8 @@
 LE MAGICIEN DES COULEURS
 Jeu de plateforme d'après l'idée de l'album d'Arnold Lobel (projet perso).
 
+EN LIGNE : https://narusly.github.io/magicien-des-couleurs/
+
 LANCER LE JEU
   Double-clic sur jouer.bat (ou le raccourci du Bureau).
   Le jeu s'ouvre dans une fenêtre Edge. F11 = plein écran (ou Options > Plein écran).
@@ -11,11 +13,11 @@ COMMANDES             Manette PS5          Clavier
   Sauter              Croix                Espace (ou Z / flèche haut)
   Sauter plus haut    garder Croix         garder Espace
   Descendre planche   bas + Croix          bas + Espace
-  Lancer un sort      Carré                J ou X
-  Élan (dès le rouge) Rond / R1 / R2       Maj ou C
+  Lancer un sort      Carré                X ou J
+  Élan (dès le rouge) Rond / R1 / R2       C ou L
   Grimper (liane)     haut                 Z / flèche haut
   Lâcher la liane     Croix                Espace
-  Pause               OPTIONS              Échap ou Entrée
+  Pause / commandes   OPTIONS              Échap
 
 LES NIVEAUX
   0. Le Monde Gris (tutoriel) : le calme, puis l'ennui (tout se répète).
