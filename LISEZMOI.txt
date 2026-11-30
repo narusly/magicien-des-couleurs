@@ -1,0 +1,52 @@
+LE MAGICIEN DES COULEURS
+Jeu de plateforme d'après l'idée de l'album d'Arnold Lobel (projet perso).
+
+LANCER LE JEU
+  Double-clic sur jouer.bat (ou le raccourci du Bureau).
+  Le jeu s'ouvre dans une fenêtre Edge. F11 = plein écran (ou Options > Plein écran).
+  Manette PS5 : la brancher en USB avant de lancer (le Bluetooth marche aussi).
+
+COMMANDES             Manette PS5          Clavier
+  Se déplacer         stick / croix        flèches ou Q D
+  Sauter              Croix                Espace (ou Z / flèche haut)
+  Sauter plus haut    garder Croix         garder Espace
+  Descendre planche   bas + Croix          bas + Espace
+  Lancer un sort      Carré                J ou X
+  Élan (dès le rouge) Rond / R1 / R2       Maj ou C
+  Grimper (liane)     haut                 Z / flèche haut
+  Lâcher la liane     Croix                Espace
+  Pause               OPTIONS              Échap ou Entrée
+
+LES NIVEAUX
+  0. Le Monde Gris (tutoriel) : le calme, puis l'ennui (tout se répète).
+  1. Le Pays Bleu : la mer et le ciel, puis la tristesse, la pluie, le déluge.
+     Boss : le Grand Chagrin.
+  2. Le Pays Jaune : le soleil et l'été, puis la canicule et l'éblouissement
+     (jauge de chaleur : se mettre à l'ombre). Boss : le Soleil Brûlant.
+  3. Le Pays Rouge : l'élan et la passion, puis la colère et le feu.
+     Boss : le Taureau de la Colère.
+  Puis le magicien mélange ses couleurs deux à deux :
+  4. Le Pays Vert (bleu + jaune) : le printemps, puis l'envahissement et la
+     jalousie (lianes à grimper, bourgeons qui font pousser des feuilles,
+     marais empoisonné, double jaloux qui refait tes gestes). Boss : l'Envie.
+  5. Le Pays Orange (jaune + rouge) : la fête foraine, puis l'excitation
+     (ballons, grande roue, feux d'artifice, puis course sans pouvoir
+     s'arrêter sur un sol qui rebondit). Boss : le Diable à Ressort.
+  6. Le Pays Violet (rouge + bleu) : le rêve, puis le cauchemar (gravité
+     légère, anneaux qui inversent la gravité, obscurité, ombres).
+     Boss : le Cauchemar — allumer les trois lampes avec des sorts pour
+     le forcer à se montrer.
+  Les boss ne craignent les sorts (ou un saut sur la tête) que quand ils
+  faiblissent : ils sont alors entourés d'un cercle blanc.
+
+MUSIQUE
+  Tout est synthétisé par le jeu. Un même thème revient dans chaque niveau,
+  joué par les instruments de la couleur, et se déforme quand le côté
+  négatif prend le dessus.
+
+POUR LE DÉVELOPPEMENT
+  python tools/test.py        banc de test (sauts possibles, boss, dessin, musiques)
+  python tools/test_son.py D  rend les musiques en WAV dans le dossier D et mesure les volumes
+  python tools/fumee.py       fait tourner le jeu quelques secondes et relève les erreurs
+  python tools/capture.py D "nom=niveau=bleu&x=40&shot=60"   capture d'écran
+  index.html?niveau=jaune&x=120   démarrer à une colonne précise (&boss=1 : arène, &god=1 : invincible)
