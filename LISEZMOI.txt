@@ -52,3 +52,9 @@ POUR LE DÉVELOPPEMENT
   python tools/fumee.py       fait tourner le jeu quelques secondes et relève les erreurs
   python tools/capture.py D "nom=niveau=bleu&x=40&shot=60"   capture d'écran
   index.html?niveau=jaune&x=120   démarrer à une colonne précise (&boss=1 : arène, &god=1 : invincible)
+
+DROITS
+  © 2026 Maxime Fruntes. Tous droits réservés. Jouer au jeu et le télécharger
+  pour y jouer est permis ; réutiliser, modifier ou redistribuer le code
+  demande l'accord de l'auteur. D'après l'album d'Arnold Lobel (projet de fan,
+  non commercial).

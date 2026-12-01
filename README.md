@@ -41,4 +41,10 @@ Les boss ne craignent les sorts (ou un saut sur la tête) que lorsqu'ils faiblis
 
 Pour jouer hors ligne sous Windows : télécharger le dépôt et lancer `jouer.bat`.
 
-D'après *Le Magicien des couleurs* d'Arnold Lobel. Projet de fan, non commercial.
+## Droits d'auteur
+
+© 2026 Maxime Fruntes. Tous droits réservés.
+
+Le code de ce dépôt est visible pour être lu, et le jeu pour être joué, mais aucune licence n'est accordée. Télécharger le jeu pour y jouer est permis. Réutiliser, modifier ou redistribuer le code demande l'accord de l'auteur.
+
+D'après *Le Magicien des couleurs* d'Arnold Lobel. Projet de fan, non commercial : l'histoire et le titre de l'album restent à leurs ayants droit.
